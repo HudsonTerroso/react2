@@ -1,0 +1,63 @@
+.bigContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.containerImg{
+    border: 1px solid #0909371A;
+    width: 360px;
+    height: 450px;
+    background-color: #F4F4FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img{
+    width: 300px;
+    height: 400px;
+}
+
+.info{
+    width: 820px;
+    height: 400px;
+    margin-left: 50px;
+}
+
+
+.divTitulo{
+    margin-bottom: 100px;
+}
+
+.titulo{
+    font-size: 40px;
+}
+
+.autor{
+    font-size: 32px;
+    opacity: 60%;
+    color: #00000099;
+}
+
+.p{
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.sinopse{
+    opacity: 80%;
+    color: #09093799;
+}
+
+.link{
+    text-decoration: none;
+    color: inherit;
+    margin-left: 55px;
+    font-size: 24px;font-weight: 700;
+}
+
+.divLink{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,23 @@
+.bigContainer{
+    display: flex;
+    justify-content: space-between;
+    padding: 3% 5%;
+    box-shadow: 0 2px 2px -1px rgba(0, 0, 0, 0.3);
+}
+
+.div1{
+    color: none;
+}
+
+.img{
+    width: 60px;
+    height: 39px;
+}
+
+.div2{
+    color: none;
+}
+
+.img2{
+    margin-left: 10px;
+}
