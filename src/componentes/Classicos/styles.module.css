@@ -38,6 +38,7 @@
 
 .img{
     width: 120px;
+    height: 200px;
     box-shadow: 0 0 0 2px #6251DD33;
 }
 
@@ -61,4 +62,13 @@
     font-weight: 700;
     font-size: 24px;
     color: #6251DD;
+    position: absolute;
+    margin-left: 140px;
+    padding-top: 40px;
+
+}
+
+.linkAll{
+    text-decoration: none;
+    color: inherit;
 }

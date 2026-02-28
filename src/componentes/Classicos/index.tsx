@@ -1,7 +1,7 @@
 import styles from './styles.module.css'
 import axios from "axios"
 import { useEffect, useState } from "react"
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 
 interface Livro {
     id: number,
@@ -41,18 +41,20 @@ export default function Classicos(){
             </div>
             <div className={styles.cardGrip}>
                 {livros.map(livro => (
-                    <div className={styles.bigContainer} key={livro.id}>
-                        <div className={styles.container}>
-                            <div>
-                                <img className={styles.img} src={livro.capa} alt="" />
-                            </div>
-                            <div className={styles.divInfo}>
-                                <p className={styles.titulo}>{livro.titulo}</p>
-                                <p className={styles.autor}>{livro.autor}</p>
-                                <p className={styles.preco}>R$ {livro.preco}</p>
+                    <Link className={styles.linkAll} to={`/individual/${livro.id}`} key={livro.id}>
+                        <div className={styles.bigContainer}>
+                            <div className={styles.container}>
+                                <div>
+                                    <img className={styles.img} src={livro.capa} alt="" />
+                                </div>
+                                <div className={styles.divInfo}>
+                                    <p className={styles.titulo}>{livro.titulo}</p>
+                                    <p className={styles.autor}>{livro.autor}</p>
+                                </div>
+                                    <p className={styles.preco}>R$ {livro.preco}</p>
                             </div>
                         </div>
-                    </div>
+                    </Link>
                 ))}
             </div>
         </>
